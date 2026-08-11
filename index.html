@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjai A | Full-Stack Developer & UI/UX Designer</title>
+    <meta name="description" content="Portfolio of Sanjai A, a Full-Stack Developer and UI/UX Designer specialized in building scalable web applications and intuitive interfaces.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Theme Toggle Floating Button (Mobile & Desktop accessibility) -->
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-dot"></span>
+            <span class="logo-text">SANJAI A</span>
+        </div>
+        <nav class="desktop-nav">
+            <a href="#about" class="nav-link active">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Education</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button id="theme-toggle" aria-label="Toggle theme" class="theme-btn">
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+    </header>
+
+    <div class="layout-container">
+        <!-- Sidebar Column (Left) -->
+        <aside class="profile-sidebar">
+            <div class="sidebar-sticky">
+                <div class="profile-frame-container">
+                    <div class="profile-frame">
+                        <img src="sanjai.jpg" alt="Sanjai A" class="profile-img">
+                        <div class="frame-border"></div>
+                    </div>
+                </div>
+                
+                <h1 class="profile-name">Sanjai A</h1>
+                <h2 class="profile-title">Full-Stack Developer &<br>UI/UX Designer</h2>
+                <p class="profile-bio">
+                    Building scalable backend services and creating human-centered interfaces. Expecting graduation in 2027.
+                </p>
+
+                <!-- Status indicator -->
+                <div class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    <span class="status-text">Available for internships & collaborations</span>
+                </div>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <button id="copy-email-btn" class="interactive-link copy-btn" title="Click to copy email">
+                            sanjai20060803@gmail.com
+                            <span class="tooltip" id="copy-tooltip">Copy email</span>
+                        </button>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <a href="tel:+919080239538" class="interactive-link">+91 9080239538</a>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/sanjai20060803-blip" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sanjai-a-b85368308" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Column (Right) -->
+        <main class="content-scroll">
+            
+            <!-- ABOUT SECTION -->
+            <section id="about" class="content-section scroll-reveal">
+                <h3 class="section-tag">// Profile</h3>
+                <h2 class="section-heading">Designing interfaces, scripting backends.</h2>
+                <div class="section-body">
+                    <p class="highlight-text">
+                        I bridge the gap between interface aesthetics and systems implementation. As an Information Technology student at Manakula Vinayagar Institute of Technology, I specialize in the MERN stack alongside system design, algorithms, and prompt engineering.
+                    </p>
+                    <p>
+                        My philosophy is simple: websites should look premium, load instantly, and solve actual problems. With a background in UI/UX and experience building full-stack platforms from scratch, I focus on writing maintainable, clean code while engineering layout grids and visual rhythms that invite user interaction.
+                    </p>
+                </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+            <section id="projects" class="content-section scroll-reveal">
+                <h3 class="section-tag">// Works</h3>
+                <h2 class="section-heading">Featured Projects</h2>
+                
+                <div class="projects-list">
+                    <!-- Project 1: Recruitment System -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <span class="project-year">2026</span>
+                            <h4 class="project-title">RECRUITMENT SYSTEM</h4>
+                        </div>
+                        <p class="project-description">
+                            A comprehensive full-stack recruitment portal featuring automated technical screening. Designed for fluid UX, candidates experience clean quiz environments, while recruiters gain interactive visual tracking dashboards.
+                        </p>
+                        
+                        <div class="project-details-grid">
+                            <div>
+                                <span class="detail-label">AI Integration</span>
+                                <span class="detail-val">Google Gemini AI SDK parses responses, generates dynamically tailored coding questions, and compiles feedback.</span>
+                            </div>
+                            <div>
+                                <span class="detail-label">Role-Based Control</span>
+                                <span class="detail-val">JWT-secured routing separation for Candidates and Recruiters with granular dashboard access.</span>
+                            </div>
+                        </div>
+
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">React (Vite)</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Gemini AI</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SKILLS SECTION -->
+            <section id="skills" class="content-section scroll-reveal">
+                <h3 class="section-tag">// Expertise</h3>
+                <h2 class="section-heading">Skills & Architecture</h2>
+                
+                <div class="skills-grid">
+                    <div class="skills-category">
+                        <h4 class="category-title">
+                            <span class="title-decor">01.</span> Frontend & Design
+                        </h4>
+                        <p class="category-description">Creating structured layouts, design languages, and interactive codebases.</p>
+                        <div class="skill-pills">
+                            <span>React</span>
+                            <span>HTML5 / CSS3</span>
+                            <span>Figma</span>
+                            <span>Canva</span>
+                            <span>Design Systems</span>
+                            <span>Responsive Web</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h4 class="category-title">
+                            <span class="title-decor">02.</span> Backend & Database
+                        </h4>
+                        <p class="category-description">Building robust RESTful endpoints, API integrations, and database schemas.</p>
+                        <div class="skill-pills">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>MySQL</span>
+                            <span>REST APIs</span>
+                            <span>JWT Auth</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h4 class="category-title">
+                            <span class="title-decor">03.</span> Languages & Systems
+                        </h4>
+                        <p class="category-description">Object-oriented architectures, algorithmic problem solving, and prompt flows.</p>
+                        <div class="skill-pills">
+                            <span>Python</span>
+                            <span>Java</span>
+                            <span>OOP Concepts</span>
+                            <span>Data Structures (DSA)</span>
+                            <span>Git & GitHub</span>
+                            <span>Prompt Engineering (AWS)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EDUCATION & CERTIFICATIONS SECTION -->
+            <section id="experience" class="content-section scroll-reveal">
+                <h3 class="section-tag">// History</h3>
+                <h2 class="section-heading">Education & Credentials</h2>
+                
+                <div class="timeline">
+                    <!-- Education Item -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-time">2023 - 2027</span>
+                                <h4 class="timeline-title">B.Tech in Information Technology</h4>
+                                <span class="timeline-inst">Manakula Vinayagar Institute of Technology, Pondicherry</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Software Engineering.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Certification Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-row">
+                                    <h4 class="timeline-title">UI/UX Designer Certification</h4>
+                                    <button class="cert-toggle-btn" aria-label="Toggle Certificate proof" title="View Certificate Proof">
+                                        <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                </div>
+                                <span class="timeline-time">2025</span>
+                                <span class="timeline-inst">NoviTech, Coimbatore</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Specialized in wireframing, high-fidelity UI mockup prototyping, responsive user flows, and heuristic usability evaluations.
+                            </p>
+                            <!-- Certificate Image Drawer -->
+                            <div class="cert-expand-container">
+                                <div class="cert-image-wrapper">
+                                    <img src="cert_uiux.png" alt="UI/UX Designer Course Certificate" class="cert-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certification Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-row">
+                                    <h4 class="timeline-title">Foundation of Prompt Engineering</h4>
+                                    <button class="cert-toggle-btn" aria-label="Toggle Certificate proof" title="View Certificate Proof">
+                                        <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                </div>
+                                <span class="timeline-time">2025</span>
+                                <span class="timeline-inst">AWS Training and Certifications</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Covering core principles of context guidance, chain-of-thought orchestration, model response evaluation, and agentic integrations.
+                            </p>
+                            <!-- Certificate Image Drawer -->
+                            <div class="cert-expand-container">
+                                <div class="cert-image-wrapper">
+                                    <img src="cert_prompt.png" alt="AWS Prompt Engineering Course Certificate" class="cert-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certification Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-row">
+                                    <h4 class="timeline-title">CCNA: Switching, Routing, and Wireless Essentials</h4>
+                                    <button class="cert-toggle-btn" aria-label="Toggle Certificate proof" title="View Certificate Proof">
+                                        <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                </div>
+                                <span class="timeline-time">2026</span>
+                                <span class="timeline-inst">CISCO NETWORKING ACADEMY</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Covering advanced configurations for VLANs, inter-VLAN routing, switched network redundancy (STP & EtherChannel), IPv4 and IPv6 static routing, and WLC wireless network security setups.
+                            </p>
+                            <!-- Certificate Image Drawer -->
+                            <div class="cert-expand-container">
+                                <div class="cert-image-wrapper">
+                                    <img src="cert_ccna.png" alt="Cisco CCNA Switching Routing Wireless Course Certificate" class="cert-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certification Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-row">
+                                    <h4 class="timeline-title">Getting Started with Cybersecurity</h4>
+                                    <button class="cert-toggle-btn" aria-label="Toggle Certificate proof" title="View Certificate Proof">
+                                        <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                </div>
+                                <span class="timeline-time">2026</span>
+                                <span class="timeline-inst">IBM SkillsBuild</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Covering foundational cybersecurity principles, threat landscape analysis, data protection protocols, network security controls, and cryptography basics.
+                            </p>
+                            <!-- Certificate Image Drawer -->
+                            <div class="cert-expand-container">
+                                <div class="cert-image-wrapper">
+                                    <img src="cert_ibm.png" alt="IBM SkillsBuild Getting Started with Cybersecurity Certificate" class="cert-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certification Item 5 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-row">
+                                    <h4 class="timeline-title">Web Development Internship</h4>
+                                    <button class="cert-toggle-btn" aria-label="Toggle Certificate proof" title="View Certificate Proof">
+                                        <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                </div>
+                                <span class="timeline-time">2026</span>
+                                <span class="timeline-inst">Zidio Development</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Completed a professional internship in Web Development, demonstrating skills in building responsive web layouts, component structures, and clean codebase integrations.
+                            </p>
+                            <!-- Certificate Image Drawer -->
+                            <div class="cert-expand-container">
+                                <div class="cert-image-wrapper">
+                                    <img src="cert_zidio.png" alt="Zidio Development Web Development Internship Certificate" class="cert-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="content-section scroll-reveal">
+                <h3 class="section-tag">// Connect</h3>
+                <h2 class="section-heading">Start a Conversation</h2>
+                <div class="section-body">
+                    <p>
+                        I'm currently looking for developer and designer opportunities where I can apply my MERN stack skills and UI/UX background. If you want to discuss a project, query a capability, or simply exchange engineering ideas, feel free to drop a message.
+                    </p>
+                    
+                    <div class="footer-cta-container">
+                        <a href="mailto:sanjai20060803@gmail.com" class="cta-button">
+                            <span>Get in touch via Email</span>
+                            <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12,5 19,12 12,19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="main-footer">
+                <p>&copy; 2026 Sanjai A. All rights reserved.</p>
+                <div class="footer-meta">
+                    <span>Active in Pondicherry, India</span>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- Custom Cursor Glow effect (subtle overlay) -->
+    <div id="cursor-glow"></div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
